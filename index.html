@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRONFIT | No Excuses</title>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">IRON<span>FIT</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase">
+                    <li class="nav-item"><a class="nav-link" href="#entrenadores">Entrenadores</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#planes">Planes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#horarios">Horarios</a></li>
+                    <li class="nav-item"><a class="btn btn-volt ms-lg-3" href="#contacto">ÚNETE AHORA</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="overlay"></div>
+        <video playsinline autoplay muted loop class="video-bg">
+            <source src="gym-video.mp4" type="video/mp4">
+        </video>
+        
+        <div class="container h-100 d-flex align-items-center">
+            <div class="hero-text">
+                <h1 class="display-1 fw-bold">FORJA TU <br><span class="text-volt">DESTINO</span></h1>
+                <p class="lead">Entrenamiento de élite para resultados extraordinarios.</p>
+                <div class="mt-4">
+                    <a href="#planes" class="btn btn-outline-light btn-lg">VER PLANES</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="entrenadores" class="py-5 bg-black">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5 text-white">NUESTROS <span class="text-volt">COACHES</span></h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="coach-card">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80" alt="Coach">
+                        <div class="coach-info">
+                            <h4>MARCUS VANE</h4>
+                            <p>Especialista en Powerlifting</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="coach-card">
+                        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=600&q=80" alt="Coach">
+                        <div class="coach-info">
+                            <h4>SARAH STRENGTH</h4>
+                            <p>Entrenamiento Funcional</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="coach-card">
+                        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=600&q=80" alt="Coach">
+                        <div class="coach-info">
+                            <h4>ALEX RUSH</h4>
+                            <p>Coach de HIIT y Cardio</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="planes" class="py-5 bg-darker">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5 text-white">ELIGE TU <span class="text-volt">NIVEL</span></h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="plan-card p-5 border border-secondary h-100">
+                        <h3>BÁSICO</h3>
+                        <div class="price fw-bold mb-4">$29<span>/mes</span></div>
+                        <ul class="list-unstyled mb-5">
+                            <li><i class="bi bi-check2 text-volt"></i> Acceso 24/7</li>
+                            <li><i class="bi bi-check2 text-volt"></i> Área de Pesas</li>
+                            <li class="text-muted"><i class="bi bi-x"></i> Entrenador Personal</li>
+                        </ul>
+                        <button class="btn btn-outline-volt w-100">SELECCIONAR</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="plan-card p-5 border border-volt bg-black h-100">
+                        <span class="badge bg-volt text-dark mb-2">MÁS POPULAR</span>
+                        <h3>PRO</h3>
+                        <div class="price fw-bold mb-4 text-volt">$49<span>/mes</span></div>
+                        <ul class="list-unstyled mb-5">
+                            <li><i class="bi bi-check2 text-volt"></i> Acceso 24/7</li>
+                            <li><i class="bi bi-check2 text-volt"></i> Clases Grupales</li>
+                            <li><i class="bi bi-check2 text-volt"></i> Plan Nutricional</li>
+                        </ul>
+                        <button class="btn btn-volt w-100">SELECCIONAR</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="horarios" class="py-5 bg-black">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5 text-white">HORARIOS DE <span class="text-volt">CLASES</span></h2>
+            <div class="table-responsive">
+                <table class="table table-dark table-hover text-center border-secondary">
+                    <thead>
+                        <tr>
+                            <th class="text-volt">HORA</th>
+                            <th>LUNES</th>
+                            <th>MIÉRCOLES</th>
+                            <th>VIERNES</th>
+                        </tr>
+                    </thead>
+                    <tbody class="align-middle">
+                        <tr>
+                            <td class="fw-bold">07:00 AM</td>
+                            <td>CrossFit</td>
+                            <td>Yoga Pro</td>
+                            <td>HIIT</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">18:00 PM</td>
+                            <td>Boxeo</td>
+                            <td>Spinning</td>
+                            <td>MMA</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-5 bg-volt text-dark">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h2 class="fw-bold display-4">¿LISTO PARA <br>EMPEZAR?</h2>
+                    <p class="fs-5 mt-3">Déjanos tus datos y te regalamos una semana de prueba gratis.</p>
+                </div>
+                <div class="col-md-6">
+                    <form class="p-4 bg-black rounded shadow text-white">
+                        <div class="mb-3">
+                            <label class="form-label">Nombre</label>
+                            <input type="text" class="form-control bg-dark border-secondary text-white">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control bg-dark border-secondary text-white">
+                        </div>
+                        <button type="button" class="btn btn-volt w-100 mt-2">QUIERO MI SEMANA GRATIS</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 bg-black border-top border-secondary text-center">
+        <p class="text-muted mb-0">© 2026 IRONFIT GYM. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
